@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /panel
+Disallow: /_authenticated
+
+Sitemap: https://avoxa.ir/sitemap.xml

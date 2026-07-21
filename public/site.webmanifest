@@ -1,0 +1,15 @@
+{
+  "name": "آووکسا | Avoxa Music",
+  "short_name": "Avoxa",
+  "description": "مرجع دانلود آهنگ جدید ایرانی و خارجی",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0b0b14",
+  "theme_color": "#7c3aed",
+  "lang": "fa",
+  "dir": "rtl",
+  "icons": [
+    { "src": "/favicon.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "/favicon.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
